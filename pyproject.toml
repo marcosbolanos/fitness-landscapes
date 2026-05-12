@@ -4,4 +4,8 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "polars>=1.40.1",
+    "pyright>=1.1.409",
+    "scikit-learn>=1.8.0",
+]
