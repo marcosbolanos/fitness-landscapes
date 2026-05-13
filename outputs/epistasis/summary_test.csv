@@ -1,2 +1,0 @@
-dataset_name,reference_length,total_variants,single_mutation_variants,unique_single_mutations,combined_variants_total,combined_variants_evaluable,combined_variants_excluded_missing_single,mae,rmse,r2,count_0_mut,count_10_mut,count_11_mut,count_12_mut,count_13_mut,count_14_mut,count_15_mut,count_16_mut,count_1_mut,count_2_mut,count_3_mut,count_4_mut,count_5_mut,count_6_mut,count_7_mut,count_8_mut,count_9_mut
-AAV,90,15307,180,180,15126,12,15114,0.19419062334449447,0.2130928885281997,-6.2860459389685985,1,272,109,65,30,9,7,1,180,944,2333,3285,3104,2266,1402,847,452
